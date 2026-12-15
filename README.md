@@ -15,19 +15,19 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-🔭 I’m currently working on: 
-  - An enrollment machine learning model to determine the factors that lead to enrollment and retention at a private school
-  - A financial machine learning model for a private school to determine how different factors will affect the finances of the organization
-  - Getting up to date as a new NASA Citizen Scientist (OSDR AI/ML AWG)
+🔭 I’m currently working on:   
+  - A model to predict dark matter halo mass based on observable properties
+  - Research to improve the quality of scientific citations
+  - A suite of personalized apps to assist in my research and productivity
 
 🌱 Current and recent eduation
-  - Working on Master's Degree in Data Science at Harvard Extension
-  - Recent professional certificate in Applied Data Science from MIT
+  - Master's Degree student - Data Science and Artificial Intelligence at Harvard Extension
+  - Professional certificate in Applied Data Science from MIT
 
 🔥 Interests and next projects:
   - I'm interested in scientific modeling and machine learning especially topics in physics and astrophysics
   - Musician
-  - Training for ultramarathon
+  
  
 
 😄 Pronouns:
