@@ -50,7 +50,7 @@ cosmological simulations.
 
 **Tools:** Python, pandas, NumPy, scikit-learn, IllustrisTNG
 
-### Space Weather Forecasting Using Spectrograms
+### [Space Weather Forecasting Using Spectrograms](https://github.com/bddurst/bddurst/tree/main/SpaceWeather)
 
 Investigated whether time-frequency representations of solar
 wind measurements could improve forecasts of geomagnetic
