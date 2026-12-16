@@ -1,3 +1,5 @@
+<img src="github.com/bddurst/bddurst/blob/main/Githubbanner.svg" alt="Illustration of a galaxy gravitationally lensing a background source into arcs" width="100%">
+
 # Brian Durst
 
 ### Computational Astrophysics | Machine Learning | Scientific Computing
