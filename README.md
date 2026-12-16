@@ -1,38 +1,162 @@
-## Hi there 
+# Hi, I'm Brian Durst 👋
 
-<!--
-**bddurst/bddurst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computational Astrophysics | Machine Learning | Scientific Computing
 
-Here are some ideas to get you started:
+I'm a graduate student in Data Science at Harvard University with
+a background in computer science, physics, and more than 25 years
+of professional experience in technology and software engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm particularly interested in applying machine learning and
+computational methods to fundamental questions in astrophysics
+and cosmology.
 
-🔭 I’m currently working on:   
-  - A model to predict dark matter halo mass based on observable properties
-  - Research to improve the quality of scientific citations
-  - A suite of personalized apps to assist in my research and productivity
+My long-term research interests center on dark matter,
+gravitational lensing, and the relationship between observable
+galaxy properties and the underlying structure of the universe.
 
-🌱 Current and recent eduation
-  - Master's Degree student - Data Science and Artificial Intelligence at Harvard Extension
-  - Professional certificate in Applied Data Science from MIT
+---
 
-🔥 Interests and next projects:
-  - I'm interested in scientific modeling and machine learning especially topics in physics and astrophysics
-  - Musician
-  
- 
+## 🔭 Selected Research Projects
 
-😄 Pronouns:
-  - he/him
+### Strong Gravitational Lensing | Rubin Observatory
 
+Developing a machine learning pipeline to detect strong
+gravitational lensing signatures in astronomical survey imagery.
 
+- Processing Rubin Observatory Data Preview 1 (DP1) multiband imagery.
+- Generating simulated gravitational lenses using lenstronomy.
+- Investigating convolutional neural networks, image segmentation,
+  and transfer learning.
+- Exploring methods to reduce the domain gap between simulated
+  and observational astronomical data.
 
-    
+**Tools:** Python, Astropy, lenstronomy, NumPy, Deep Learning
+
+### Dark Matter Halo Mass and Galaxy Properties
+
+Investigating the relationship between observable galaxy
+properties and their underlying dark matter halos using
+cosmological simulations.
+
+- Analyzing galaxy and halo catalogs from IllustrisTNG (TNG100-1).
+- Evaluating the relative predictive contributions of observable
+  galaxy properties to halo mass estimates.
+- Investigating which properties provide information beyond
+  stellar mass alone.
+- Applying statistical modeling and machine learning to explore
+  the galaxy–halo connection.
+
+**Tools:** Python, pandas, NumPy, scikit-learn, IllustrisTNG
+
+### Space Weather Forecasting Using Spectrograms
+
+Investigated whether time-frequency representations of solar
+wind measurements could improve forecasts of geomagnetic
+activity six hours in advance.
+
+- Processed historical solar wind observations from NASA's
+  OMNI dataset.
+- Transformed 24-hour observation windows across nine solar
+  wind variables into spectrograms.
+- Developed convolutional neural networks and transfer learning
+  models to forecast the planetary Kp index.
+- Investigated class imbalance, rare-event prediction, and
+  model performance during geomagnetic storms.
+
+**Tools:** Python, TensorFlow, Keras, MobileNetV2, SciPy, NumPy
+
+### Citation Bias in Large Language Models
+
+Investigating potential systematic biases in AI-generated
+scientific citation recommendations and their implications
+for scientific discovery.
+
+- Developing blinded experimental evaluations using matched
+  pairs of scientific publications.
+- Investigating the influence of citation frequency, institutional
+  affiliation, and publication venue on recommendation behavior.
+- Developing quantitative methods to distinguish recommendation
+  bias from differences in scientific relevance and quality.
+
+**Research Advisor:** Pavlos Protopapas, Harvard University
+
+---
+
+## 🛠️ Research Tools and Software
+
+### [Lab](https://github.com/bddurst/Lab)
+
+A research management application I'm developing to support
+my own scientific work, including project organization,
+dataset documentation, experimental tracking, and research notes.
+
+I'm interested in building tools that make scientific research
+more organized, transparent, and reproducible.
+
+---
+
+## 🎓 Education
+
+**Harvard University — Extension School**
+- Master of Liberal Arts, Extension Studies, Data Science
+- Expected May 2028
+
+**Massachusetts Institute of Technology**
+- Applied Data Science Professional Certificate, 2025
+
+**Michigan State University**
+- Graduate Certificate in Educational Technology, 2019
+
+**Oakland University**
+- B.S. Computer Science, Minor in Physics
+- Cum Laude, Special Departmental Honors
+- Coursework in Modern Physics and General Relativity
+
+---
+
+## 🌌 Research Interests
+
+- Computational Astrophysics
+- Dark Matter and Cosmology
+- Strong and Weak Gravitational Lensing
+- Galaxy–Halo Connection
+- Scientific Machine Learning
+- Physics-Informed Neural Networks
+- Bayesian Inference and Uncertainty Quantification
+- Computer Vision in Astronomy
+
+---
+
+## 💻 Technical Toolkit
+
+| Area | Technologies |
+|------|--------------|
+| Languages | Python, R, SQL |
+| Machine Learning | scikit-learn, TensorFlow, Keras, PyTorch |
+| Scientific Computing | NumPy, SciPy, pandas |
+| Astronomy | Astropy, lenstronomy, IllustrisTNG |
+| Computer Vision | OpenCV, CNNs, Transfer Learning |
+| Development | Git, GitHub, Jupyter, Google Colab |
+
+---
+
+## 🤝 Scientific Engagement
+
+- Harvard–Smithsonian Center for Astrophysics — AstroAI participant
+- NASA Open Science Data Repository — AI/ML Analysis Working Group
+- American Astronomical Society
+
+---
+
+## 🎸 Beyond Research
+
+I'm a guitarist, trail runner, and lifelong student of physics
+with a particular fascination for the fundamental nature of
+the universe.
+
+I'm always interested in connecting with researchers working
+at the intersection of astrophysics, physics, and machine learning.
+
+📫 brd404@g.harvard.edu
+
+😄 He/Him
