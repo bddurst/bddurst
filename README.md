@@ -71,10 +71,6 @@ Investigating potential systematic biases in AI-generated
 scientific citation recommendations and their implications
 for scientific discovery.
 
-- Developing blinded experimental evaluations using matched
-  pairs of scientific publications.
-- Investigating the influence of citation frequency, institutional
-  affiliation, and publication venue on recommendation behavior.
 - Developing quantitative methods to distinguish recommendation
   bias from differences in scientific relevance and quality.
 
