@@ -1,4 +1,4 @@
-# Hi, I'm Brian Durst 👋
+# Brian Durst
 
 ### Computational Astrophysics | Machine Learning | Scientific Computing
 
@@ -16,7 +16,7 @@ galaxy properties and the underlying structure of the universe.
 
 ---
 
-## 🔭 Selected Research Projects
+## Selected Research Projects
 
 ### Strong Gravitational Lensing | Rubin Observatory
 
@@ -78,7 +78,7 @@ for scientific discovery.
 
 ---
 
-## 🛠️ Research Tools and Software
+## Research Tools and Software
 
 ### [Lab](https://github.com/bddurst/Lab)
 
@@ -91,7 +91,7 @@ more organized, transparent, and reproducible.
 
 ---
 
-## 🎓 Education
+## Education
 
 **Harvard University — Extension School**
 - Master of Liberal Arts, Extension Studies, Data Science
@@ -110,7 +110,7 @@ more organized, transparent, and reproducible.
 
 ---
 
-## 🌌 Research Interests
+## Research Interests
 
 - Computational Astrophysics
 - Dark Matter and Cosmology
@@ -123,7 +123,7 @@ more organized, transparent, and reproducible.
 
 ---
 
-## 💻 Technical Toolkit
+## Technical Toolkit
 
 | Area | Technologies |
 |------|--------------|
@@ -136,7 +136,7 @@ more organized, transparent, and reproducible.
 
 ---
 
-## 🤝 Scientific Engagement
+## Scientific Engagement
 
 - Harvard–Smithsonian Center for Astrophysics — AstroAI participant
 - NASA Open Science Data Repository — AI/ML Analysis Working Group
@@ -144,7 +144,7 @@ more organized, transparent, and reproducible.
 
 ---
 
-## 🎸 Beyond Research
+## Beyond Research
 
 I'm a guitarist, trail runner, and lifelong student of physics
 with a particular fascination for the fundamental nature of
@@ -153,6 +153,6 @@ the universe.
 I'm always interested in connecting with researchers working
 at the intersection of astrophysics, physics, and machine learning.
 
-📫 brd404@g.harvard.edu
+brd404@g.harvard.edu
 
-😄 He/Him
+He/Him
