@@ -22,6 +22,8 @@ galaxy properties and the underlying structure of the universe.
 
 ### Strong Gravitational Lensing | Rubin Observatory
 
+<img src="project-lensing.png" alt="Five simulated strong gravitational lenses showing a ring, arcs, and multiple images" width="100%">
+
 Developing a machine learning pipeline to detect strong
 gravitational lensing signatures in astronomical survey imagery.
 
@@ -35,6 +37,8 @@ gravitational lensing signatures in astronomical survey imagery.
 **Tools:** Python, Astropy, lenstronomy, NumPy, Deep Learning
 
 ### Dark Matter Halo Mass and Galaxy Properties
+
+<img src="project-halo-mass.png" alt="Illustration of a galaxy inside its dark matter halo, with observable properties used to estimate halo mass" width="100%">
 
 Investigating the relationship between observable galaxy
 properties and their underlying dark matter halos using
@@ -51,6 +55,8 @@ cosmological simulations.
 **Tools:** Python, pandas, NumPy, scikit-learn, IllustrisTNG
 
 ### [Space Weather Forecasting Using Spectrograms](https://github.com/bddurst/bddurst/tree/main/SpaceWeather)
+
+<img src="project-space-weather.png" alt="24 hours of solar wind magnetic field data from the May 2024 storm, its spectrogram, and the Kp index of 9 observed six hours later" width="100%">
 
 Investigated whether time-frequency representations of solar
 wind measurements could improve forecasts of geomagnetic
@@ -69,6 +75,8 @@ activity six hours in advance.
 
 ### Citation Bias in Large Language Models
 
+<img src="project-citation-bias.png" alt="Diagram of a language model choosing between two matched papers with different citation counts" width="100%">
+
 Investigating potential systematic biases in AI-generated
 scientific citation recommendations and their implications
 for scientific discovery.
@@ -83,6 +91,8 @@ for scientific discovery.
 ## Research Tools and Software
 
 ### [Lab](https://github.com/bddurst/Lab)
+
+<img src="project-lab.png" alt="Diagram linking question, method, data, experiment, result, and manuscript" width="100%">
 
 A research management application I'm developing to support
 my own scientific work, including project organization,
